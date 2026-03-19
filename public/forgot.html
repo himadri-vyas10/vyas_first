@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reset Password</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <main class="card home-shell">
+        <div>
+          <div class="brand-pill">BTG Demo</div>
+          <h1>Reset password</h1>
+          <p>Enter your email to receive a reset link.</p>
+        </div>
+        <form id="forgotForm">
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <button type="submit">Send reset link</button>
+        </form>
+        <div class="status" id="status"></div>
+        <a class="link" href="/">Back to login</a>
+      </main>
+    </div>
+
+    <script src="forgot.js"></script>
+  </body>
+</html>

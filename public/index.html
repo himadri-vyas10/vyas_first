@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BTG Demo Auth</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <main class="auth-shell">
+        <section class="auth-left">
+          <div class="brand-pill">BTG Demo</div>
+          <h1>Create your workspace in minutes.</h1>
+          <p class="lead">
+            A clean, focused auth flow with strong validation and a smooth handoff
+            from signup to login.
+          </p>
+          <div class="feature-list">
+            <div class="feature">
+              <span class="dot"></span>
+              Fast signup with required fields
+            </div>
+            <div class="feature">
+              <span class="dot"></span>
+              Secure password hashing
+            </div>
+            <div class="feature">
+              <span class="dot"></span>
+              Redirect to home after login
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <header class="card-head">
+            <h2>Get started</h2>
+            <p>Sign up first, then log in to continue.</p>
+          </header>
+
+          <div class="tabs">
+            <button class="tab active" data-tab="signup">Sign Up</button>
+            <button class="tab" data-tab="login">Log In</button>
+          </div>
+
+          <div class="tab-panel" id="signup">
+            <form id="signupForm">
+              <label>
+                Name
+                <input type="text" name="name" placeholder="Full name" required />
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" placeholder="you@example.com" required />
+              </label>
+              <label>
+                Password
+                <input type="password" name="password" placeholder="At least 8 characters" minlength="8" required />
+              </label>
+              <button type="submit">Create account</button>
+            </form>
+            <form id="signupOtpForm" class="otp-panel hidden">
+              <label>
+                Email
+                <input type="email" name="email" readonly />
+              </label>
+              <label>
+                OTP
+                <input type="text" name="otp" placeholder="6-digit code" required />
+              </label>
+              <button type="submit">Verify OTP</button>
+            </form>
+          </div>
+
+          <div class="tab-panel hidden" id="login">
+            <form id="loginForm">
+              <label>
+                Email
+                <input type="email" name="email" placeholder="you@example.com" required />
+              </label>
+              <label>
+                Password
+                <input type="password" name="password" placeholder="Your password" required />
+              </label>
+              <button type="submit">Log in</button>
+            </form>
+            <form id="loginOtpForm" class="otp-panel hidden">
+              <label>
+                Email
+                <input type="email" name="email" readonly />
+              </label>
+              <label>
+                OTP
+                <input type="text" name="otp" placeholder="6-digit code" required />
+              </label>
+              <button type="submit">Verify OTP</button>
+            </form>
+            <a class="link" href="/forgot.html">Forgot password?</a>
+          </div>
+
+          <div class="status" id="status"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
